@@ -7,7 +7,9 @@ authors = [
     { name = "Erel Vardi", email = "Erel.vardi@s.afeka.ac.il" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pyside6>=6.12.1",
+]
 
 [project.scripts]
 lesson4 = "lesson4:main"
